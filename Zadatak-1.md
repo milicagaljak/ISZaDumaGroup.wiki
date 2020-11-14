@@ -1,6 +1,6 @@
 # Milos Mikovic, 1050/2020:
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Slucajevi upotrebe Registracija i Prijavljivanje(samo dijagram).
+* Planirano za naredni zadatak: Zavrsetak slucaja upotrebe Prijavljivanje i dalji rad na slucajevima upotrebe vezanim za nabavku.
 
 # Nikoleta Vukajlovic, 1054/2020
 * Urađeno za ovaj zadatak: Opisani i odrađeni slučaj upotrebe: registracija korisnika i otpuštanje zaposlenog
