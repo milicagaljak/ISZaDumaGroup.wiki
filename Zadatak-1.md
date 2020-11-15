@@ -15,5 +15,6 @@
 * Planirano za naredni zadatak:
 
 # Milica Galjak, 1071/2020
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Uradjen slucaj upotrebe sa dijagramom za narucivanje keteringa
+* Planirano za naredni zadatak: Nadogradnja uradjenog slucaja i povezivanje sa ostalim slucajevima upotrebe
+ 
