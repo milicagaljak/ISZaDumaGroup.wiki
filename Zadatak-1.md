@@ -11,8 +11,8 @@
 * Planirano za naredni zadatak: Nastavak rada na analizi sistema i dodavanje preostalih dijagrama koji su potrebni
 
 # Andjela Krizan, 1083/2020
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Opisan slucaj upotrebe Fotografija. Uradjen dijagram za taj slucaj upotrebe
+* Planirano za naredni zadatak: Poboljsanje ovog slucaja upotrebe, povezivanje sa ostalim slucajevima upotrebe
 
 # Milica Galjak, 1071/2020
 * Urađeno za ovaj zadatak: Uradjen slucaj upotrebe sa dijagramom za narucivanje keteringa
