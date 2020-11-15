@@ -7,8 +7,8 @@
 * Planirano za naredni zadatak: Nastavak opisivanja slučajeva upotrebe vezanih za rad sa zaposlenim
 
 # Veronika Miljakovic, 1060/2020
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Slucaj upotrebe Prenosivi bar uz prateci dijagram, uvod i pocetna verzija analize sistema
+* Planirano za naredni zadatak: Nastavak rada na analizi sistema i dodavanje preostalih dijagrama koji su potrebni
 
 # Andjela Krizan, 1083/2020
 * Urađeno za ovaj zadatak:
