@@ -7,8 +7,10 @@
 * Planirano za naredni zadatak: Priprema modela baze.
 
  
-# Milica Galjak, 1071/2020
-* 
+# Miloš Miković, 1050/2020
+* Urađeno za ovaj zadatak: Urađen slučaj upotrebe prijavljivanje, izmenjen i dopunjen slučaj upotrebe registracija klijenta, dodati dijagrami aktivnosti za oba slučaja.
+* Planirano za naredni zadatak: Priprema modela baze.
+
  
 # Milica Galjak, 1071/2020
 * 
