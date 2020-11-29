@@ -14,7 +14,7 @@
  
 # Veronika Miljaković, 1060/2020
 * Urađeno za ovaj zadatak: Izmenjen slučaj upotrebe i dijagram slučaja upotrebe za Prenosivi bar. Dodati dijagrami aktivnosti za podslučajeve. Dopunjena analiza sistema.
-*Planirano za naredni zadatak: Priprema modela baze.
+* Planirano za naredni zadatak: Priprema modela baze.
 
 
 # Milica Galjak, 1071/2020
