@@ -3,7 +3,7 @@
 * 
  
 # Vukajlovic Nikoleta, 1054/2020
-* Urađeno za ovaj zadatak: Izmenjen slucaj upotrebe registracija zaposlenog, brisanje naloga zaposlenog i dodati dijagrami aktivnosti za njih. Dodat slucaj upotrebe naplata usluge sa potrebnim dijagramima.
+* Urađeno za ovaj zadatak: Izmenjen slucaj upotrebe registracija zaposlenog, brisanje naloga zaposlenog i dodati dijagrami aktivnosti za njih. Dodat slucaj upotrebe naplata usluge sa potrebnim dijagramima, kao i dijagram toka podataka.
 * Planirano za naredni zadatak: Priprema modela baze.
 
  
