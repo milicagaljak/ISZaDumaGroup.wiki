@@ -2,7 +2,7 @@
 # Milica Galjak, 1071/2020
 * 
  
-# Milica Galjak, 1071/2020
+# Vukajlovic Nikoleta, 1054/2020
 * 
  
 # Milica Galjak, 1071/2020
