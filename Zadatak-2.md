@@ -1,7 +1,7 @@
 
 # Anđela Križan, 1083/2020
 * Urađeno za ovaj zadatak: Izmenjen slučaj upotrebe Fotografija. Dodati dijagrami aktivnosti za podslčajeve.
-* Planirano za naredni zadatak: Izmena podslučaja Postprodukcija. Priprema modela baze podataka.
+* Planirano za naredni zadatak: Priprema modela baze podataka.
  
 # Vukajlovic Nikoleta, 1054/2020
 * Urađeno za ovaj zadatak: Izmenjen slucaj upotrebe registracija zaposlenog, brisanje naloga zaposlenog i dodati dijagrami aktivnosti za njih. Dodat slucaj upotrebe naplata usluge sa potrebnim dijagramima, kao i dijagram toka podataka.
