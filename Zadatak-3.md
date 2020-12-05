@@ -17,6 +17,6 @@
 * Planirano za naredni zadatak: Rad na predlogu arhitekture sistema. 
 
 # Milica Galjak, 1071/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Dodati opisi agregatnih entiteta za Naručivanje,Dostavu i Osoblje_Dostava.
+* Planirano za naredni zadatak: Arhitektura sistema
  
