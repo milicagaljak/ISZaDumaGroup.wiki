@@ -9,8 +9,8 @@
 
  
 # Miloš Miković, 1050/2020
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: uradjen dijagram tabela za bazu podataka
+* Planirano za naredni zadatak: rad na predlogu arhitekture sistema
  
 # Veronika Miljaković, 1060/2020
 * Urađeno za ovaj zadatak: Dodati opisi izvedenih entiteta Zaposleni i Menadžer. Dodat opis pogleda Plaćanje. 
