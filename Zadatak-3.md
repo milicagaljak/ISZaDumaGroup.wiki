@@ -13,8 +13,8 @@
 * Planirano za naredni zadatak: 
  
 # Veronika Miljaković, 1060/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Dodati opisi izvedenih entiteta Zaposleni i Menadžer. Dodat opis pogleda Plaćanje. 
+* Planirano za naredni zadatak: Rad na predlogu arhitekture sistema. 
 
 # Milica Galjak, 1071/2020
 * Urađeno za ovaj zadatak: 
