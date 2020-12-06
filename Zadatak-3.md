@@ -1,7 +1,7 @@
 
 # Anđela Križan, 1083/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Dodati opisi entiteta Osoblje i Priprema narudžbine.
+* Planirano za naredni zadatak: Rad na predlogu arhitekture sistema. 
  
 # Vukajlovic Nikoleta, 1054/2020
 * Urađeno za ovaj zadatak: 
