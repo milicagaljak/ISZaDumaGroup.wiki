@@ -4,8 +4,8 @@
 * Planirano za naredni zadatak: Rad na predlogu arhitekture sistema. 
  
 # Vukajlovic Nikoleta, 1054/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Napisano koji sve entiteti postoje. Dodati opisi entiteta Klijent i Korisnik.
+* Planirano za naredni zadatak: Rad na predlogu arhitekture sistema. 
 
  
 # Miloš Miković, 1050/2020
