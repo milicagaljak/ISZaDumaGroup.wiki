@@ -15,6 +15,6 @@
 * Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
 
 # Milica Galjak, 1071/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Dodat tip i slojevi arhitekture sistema,opisan Prezentacioni sloj
+* Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
  
