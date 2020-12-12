@@ -1,6 +1,6 @@
 # Anđela Križan, 1083/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Dodat dijagram predložene arhitekture sistema.
+* Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
  
 # Vukajlovic Nikoleta, 1054/2020
 * Urađeno za ovaj zadatak: 
