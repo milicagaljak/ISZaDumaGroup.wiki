@@ -1,0 +1,20 @@
+# Anđela Križan, 1083/2020
+* Urađeno za ovaj zadatak: 
+* Planirano za naredni zadatak: 
+ 
+# Vukajlovic Nikoleta, 1054/2020
+* Urađeno za ovaj zadatak: 
+* Planirano za naredni zadatak:
+
+# Miloš Miković, 1050/2020
+* Urađeno za ovaj zadatak: 
+* Planirano za naredni zadatak: 
+ 
+# Veronika Miljaković, 1060/2020
+* Urađeno za ovaj zadatak: Dodat opis Serverskog kontrolera, sloja arhitekture sistema. 
+* Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
+
+# Milica Galjak, 1071/2020
+* Urađeno za ovaj zadatak: 
+* Planirano za naredni zadatak: 
+ 
