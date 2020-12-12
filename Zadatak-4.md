@@ -7,8 +7,8 @@
 * Planirano za naredni zadatak:
 
 # Miloš Miković, 1050/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: opis karakteristika arhitekture sistema
+* Planirano za naredni zadatak: priprema slika/skica predloga korisničkog interfejsa
  
 # Veronika Miljaković, 1060/2020
 * Urađeno za ovaj zadatak: Dodat opis Serverskog kontrolera, sloja arhitekture sistema. 
