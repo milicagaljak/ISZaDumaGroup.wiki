@@ -3,8 +3,8 @@
 * Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
  
 # Vukajlovic Nikoleta, 1054/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Dodat opis klijentskog kontrolera i sloja podataka.
+* Planirano za naredni zadatak: Priprema slika/skica predloga korisničkog interfejsa.
 
 # Miloš Miković, 1050/2020
 * Urađeno za ovaj zadatak: opis karakteristika arhitekture sistema
