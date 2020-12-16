@@ -11,8 +11,8 @@
 * Planirano za naredni zadatak: 
  
 # Veronika Miljaković, 1060/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Urađen korisnički interfejs za registrovanje, prijavu i prenosivi bar
+* Planirano za naredni zadatak: Završavanje funkcionalnog prototipa i pravljenje demo verzije
 
 # Milica Galjak, 1071/2020
 * Urađeno za ovaj zadatak: Urađen korisnički interfejs keteringa.
