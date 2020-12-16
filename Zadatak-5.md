@@ -1,6 +1,6 @@
 # Anđela Križan, 1083/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Urađen korisnički interfejs za fotografiju.
+* Planirano za naredni zadatak: Završavanje funkcionalnog prototipa i pravljenje demo verzije
  
 # Vukajlovic Nikoleta, 1054/2020
 * Urađeno za ovaj zadatak: Urađen korisnički interfejs za plaćanje usluge.
