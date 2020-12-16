@@ -3,8 +3,8 @@
 * Planirano za naredni zadatak: 
  
 # Vukajlovic Nikoleta, 1054/2020
-* Urađeno za ovaj zadatak:
-* Planirano za naredni zadatak:
+* Urađeno za ovaj zadatak: Urađen korisnički interfejs za plaćanje usluge.
+* Planirano za naredni zadatak: Završavanje funkcionalnog prototipa i pravljenje demo verzije
 
 # Miloš Miković, 1050/2020
 * Urađeno za ovaj zadatak: 
