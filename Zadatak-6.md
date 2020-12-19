@@ -3,8 +3,8 @@
 * Planirano za naredni zadatak:
 
 # Nikoleta Vukajlovic, 1054/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Opisana registracija, prijava i profil korisničkog interfejsa
+* Planirano za naredni zadatak: Rad na finalnoj verziji projekta
 
 # Veronika Miljakovic, 1060/2020
 * Urađeno za ovaj zadatak: Rad na funkcionalnom prototipu. Dodat demo korišćenja aplikacije za slučaj upotrebe Fotografija. Dodat projekat za naš interfejs koji je radjen u aplikaciji Justinmind.
