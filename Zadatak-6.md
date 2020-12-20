@@ -15,6 +15,6 @@
 * Planirano za naredni zadatak: 
 
 # Milica Galjak, 1071/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Rad na funkcionalnom prototipu. Dodata zavrsna strana, uredjen korisnicki interfejs i  dodate funkcionalnosti.
+* Planirano za naredni zadatak: Dorada finalne verzije projekta.
  
