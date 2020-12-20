@@ -11,8 +11,8 @@
 * Planirano za naredni zadatak: Rad na finalnoj verziji projekta i potrebne izmene.
 
 # Andjela Krizan, 1083/2020
-* Urađeno za ovaj zadatak: 
-* Planirano za naredni zadatak: 
+* Urađeno za ovaj zadatak: Opisan korisnički interfejs za plaćanje i potvrdu narudžbine.
+* Planirano za naredni zadatak: Rad na finalnoj verziji projekta i potrebne izmene.
 
 # Milica Galjak, 1071/2020
 * Urađeno za ovaj zadatak: Rad na funkcionalnom prototipu. Dodata zavrsna strana, uredjen korisnicki interfejs i  dodate funkcionalnosti.
